@@ -1,0 +1,3 @@
+Welcome to the ternoa-subql-dictionary wiki!
+
+Work in progress...
